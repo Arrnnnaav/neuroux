@@ -1,0 +1,52 @@
+# python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# node
+node_modules/
+.next/
+out/
+dist/
+*.tsbuildinfo
+
+# env / secrets
+.env
+.env.local
+backend/.env
+
+# db
+*.db
+*.sqlite
+*.sqlite3
+
+# model weights (large, local-only)
+model_weights/
+
+# bundled ffmpeg binary (local-only, ~250MB)
+tools/
+
+# user-supplied test inputs (local-only)
+testfiles/
+
+# logs
+*.log
+
+# os
+.DS_Store
+Thumbs.db
+
+# graphify
+graphify-out/
+.graphify_*
+
+# ide / editor / agent session state
+.vscode/
+.idea/
+.claude/
+CLAUDE.md
+AGENTS.md
