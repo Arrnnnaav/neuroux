@@ -80,6 +80,8 @@ npm run dev
 # open http://localhost:3000
 ```
 
+Run the backend tests with `python -m pytest -q` (9 tests).
+
 Without TRIBE weights, the backend automatically falls back to a deterministic stub (SHA-256-of-file → seeded RNG with realistic per-modality region biases) so the rest of the pipeline is always testable.
 
 ## Repo layout
